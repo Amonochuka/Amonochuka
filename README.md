@@ -17,7 +17,7 @@ $ cat profile.json
 {
   "name":       "Amon Ochuka",
   "focus":      "Backend Development",
-  "stack":      ["Go", "Python", "PostgreSQL", "Docker"],
+  "stack":      ["Go", "Python", "SQL", "JS" "Docker"],
   "location":   "Nairobi, Kenya 🇰🇪",
   "status":     "Self-taught · Always building",
   "goal":       "Full-Stack, backend-first",
@@ -74,7 +74,7 @@ var projects = []Project{
     {
         Name:        "Ganji💰",
         Description: "Payments, but using Sats. Freelancer Freedom !",
-        Stack:       []string{"Go", "Js", "PostgreSQL", "Gin", "JS"},
+        Stack:       []string{"Go", "JS", "Typescript", "PostgreSQL", "Gin" },
     },
 }
 ```
